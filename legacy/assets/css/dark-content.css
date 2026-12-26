@@ -1,0 +1,353 @@
+/* Dark mode overrides for algorithm sub-pages only */
+/* Loaded after design-system.css and Tailwind */
+[data-theme="dark"] body {
+  background-color: #121212 !important;
+}
+[data-theme="dark"] .native-legacy-body {
+  background-color: #121212 !important;
+  background-image: none !important;
+  color: #e5e7eb;
+}
+[data-theme="dark"] .native-page-content {
+  background-color: transparent !important;
+  color: #e5e7eb;
+}
+[data-theme="dark"] .bg-white {
+  background-color: #1a1a1a !important;
+}
+[data-theme="dark"] .bg-gray-50 {
+  background-color: #121212 !important;
+}
+[data-theme="dark"] .bg-gray-100 {
+  background-color: #1e1e1e !important;
+}
+[data-theme="dark"] .text-gray-800,
+[data-theme="dark"] .text-gray-900,
+[data-theme="dark"] .text-gray-700 {
+  color: #e0e0e0 !important;
+}
+[data-theme="dark"] .text-gray-600,
+[data-theme="dark"] .text-gray-500 {
+  color: #b0b0b0 !important;
+}
+[data-theme="dark"] .text-gray-400 {
+  color: #777 !important;
+}
+[data-theme="dark"] .text-indigo-600,
+[data-theme="dark"] .text-indigo-700 {
+  color: #818cf8 !important;
+}
+[data-theme="dark"] .bg-indigo-50 {
+  background-color: rgba(99, 102, 241, 0.15) !important;
+}
+[data-theme="dark"] .bg-indigo-100 {
+  background-color: rgba(99, 102, 241, 0.2) !important;
+}
+[data-theme="dark"] .border-gray-200,
+[data-theme="dark"] .border-gray-300 {
+  border-color: #333 !important;
+}
+[data-theme="dark"] .border-indigo-500 {
+  border-color: #6366f1 !important;
+}
+[data-theme="dark"] .shadow-md,
+[data-theme="dark"] .shadow-lg,
+[data-theme="dark"] .shadow-sm,
+[data-theme="dark"] .shadow {
+  box-shadow: 0 4px 6px rgba(0,0,0,0.4) !important;
+}
+[data-theme="dark"] .hover\:bg-indigo-50:hover {
+  background-color: rgba(99, 102, 241, 0.15) !important;
+}
+[data-theme="dark"] .hover\:text-indigo-600:hover {
+  color: #818cf8 !important;
+}
+[data-theme="dark"] .hover\:shadow-lg:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5) !important;
+}
+
+/* Keep the colored teaching callouts legible when these pages render in Next. */
+[data-theme="dark"] .native-legacy-body .bg-amber-50,
+[data-theme="dark"] .native-legacy-body .bg-amber-100,
+[data-theme="dark"] .native-legacy-body .bg-blue-50,
+[data-theme="dark"] .native-legacy-body .bg-blue-100,
+[data-theme="dark"] .native-legacy-body .bg-cyan-50,
+[data-theme="dark"] .native-legacy-body .bg-emerald-50,
+[data-theme="dark"] .native-legacy-body .bg-emerald-100,
+[data-theme="dark"] .native-legacy-body .bg-green-50,
+[data-theme="dark"] .native-legacy-body .bg-green-100,
+[data-theme="dark"] .native-legacy-body .bg-indigo-50,
+[data-theme="dark"] .native-legacy-body .bg-indigo-100,
+[data-theme="dark"] .native-legacy-body .bg-lime-50,
+[data-theme="dark"] .native-legacy-body .bg-orange-50,
+[data-theme="dark"] .native-legacy-body .bg-purple-50,
+[data-theme="dark"] .native-legacy-body .bg-purple-100,
+[data-theme="dark"] .native-legacy-body .bg-red-50,
+[data-theme="dark"] .native-legacy-body .bg-red-100,
+[data-theme="dark"] .native-legacy-body .bg-rose-50,
+[data-theme="dark"] .native-legacy-body .bg-sky-50,
+[data-theme="dark"] .native-legacy-body .bg-teal-50,
+[data-theme="dark"] .native-legacy-body .bg-violet-50,
+[data-theme="dark"] .native-legacy-body .bg-yellow-50,
+[data-theme="dark"] .native-legacy-body .bg-gray-200,
+[data-theme="dark"] .native-legacy-body .bg-gray-300 {
+  background-color: #252b38 !important;
+}
+
+[data-theme="dark"] .native-legacy-body .text-amber-700,
+[data-theme="dark"] .native-legacy-body .text-amber-800,
+[data-theme="dark"] .native-legacy-body .text-amber-900,
+[data-theme="dark"] .native-legacy-body .text-amber-500,
+[data-theme="dark"] .native-legacy-body .text-amber-600,
+[data-theme="dark"] .native-legacy-body .text-blue-500,
+[data-theme="dark"] .native-legacy-body .text-blue-600,
+[data-theme="dark"] .native-legacy-body .text-blue-700,
+[data-theme="dark"] .native-legacy-body .text-blue-800,
+[data-theme="dark"] .native-legacy-body .text-blue-900,
+[data-theme="dark"] .native-legacy-body .text-cyan-600,
+[data-theme="dark"] .native-legacy-body .text-cyan-800,
+[data-theme="dark"] .native-legacy-body .text-emerald-500,
+[data-theme="dark"] .native-legacy-body .text-emerald-600,
+[data-theme="dark"] .native-legacy-body .text-emerald-700,
+[data-theme="dark"] .native-legacy-body .text-emerald-800,
+[data-theme="dark"] .native-legacy-body .text-gray-300,
+[data-theme="dark"] .native-legacy-body .text-gray-400,
+[data-theme="dark"] .native-legacy-body .text-gray-500,
+[data-theme="dark"] .native-legacy-body .text-gray-600,
+[data-theme="dark"] .native-legacy-body .text-gray-700,
+[data-theme="dark"] .native-legacy-body .text-gray-800,
+[data-theme="dark"] .native-legacy-body .text-gray-900,
+[data-theme="dark"] .native-legacy-body .text-green-300,
+[data-theme="dark"] .native-legacy-body .text-green-500,
+[data-theme="dark"] .native-legacy-body .text-green-600,
+[data-theme="dark"] .native-legacy-body .text-green-700,
+[data-theme="dark"] .native-legacy-body .text-green-800,
+[data-theme="dark"] .native-legacy-body .text-green-900,
+[data-theme="dark"] .native-legacy-body .text-indigo-200,
+[data-theme="dark"] .native-legacy-body .text-indigo-400,
+[data-theme="dark"] .native-legacy-body .text-indigo-500,
+[data-theme="dark"] .native-legacy-body .text-indigo-600,
+[data-theme="dark"] .native-legacy-body .text-indigo-700,
+[data-theme="dark"] .native-legacy-body .text-indigo-800,
+[data-theme="dark"] .native-legacy-body .text-indigo-900,
+[data-theme="dark"] .native-legacy-body .text-lime-800,
+[data-theme="dark"] .native-legacy-body .text-orange-500,
+[data-theme="dark"] .native-legacy-body .text-orange-600,
+[data-theme="dark"] .native-legacy-body .text-orange-700,
+[data-theme="dark"] .native-legacy-body .text-orange-800,
+[data-theme="dark"] .native-legacy-body .text-purple-400,
+[data-theme="dark"] .native-legacy-body .text-purple-500,
+[data-theme="dark"] .native-legacy-body .text-purple-600,
+[data-theme="dark"] .native-legacy-body .text-purple-700,
+[data-theme="dark"] .native-legacy-body .text-purple-800,
+[data-theme="dark"] .native-legacy-body .text-purple-900,
+[data-theme="dark"] .native-legacy-body .text-red-300,
+[data-theme="dark"] .native-legacy-body .text-red-500,
+[data-theme="dark"] .native-legacy-body .text-red-600,
+[data-theme="dark"] .native-legacy-body .text-red-700,
+[data-theme="dark"] .native-legacy-body .text-red-800,
+[data-theme="dark"] .native-legacy-body .text-red-900,
+[data-theme="dark"] .native-legacy-body .text-rose-500,
+[data-theme="dark"] .native-legacy-body .text-rose-600,
+[data-theme="dark"] .native-legacy-body .text-rose-700,
+[data-theme="dark"] .native-legacy-body .text-rose-800,
+[data-theme="dark"] .native-legacy-body .text-sky-600,
+[data-theme="dark"] .native-legacy-body .text-sky-800,
+[data-theme="dark"] .native-legacy-body .text-teal-600,
+[data-theme="dark"] .native-legacy-body .text-teal-700,
+[data-theme="dark"] .native-legacy-body .text-teal-800,
+[data-theme="dark"] .native-legacy-body .text-violet-600,
+[data-theme="dark"] .native-legacy-body .text-violet-800,
+[data-theme="dark"] .native-legacy-body .text-yellow-300,
+[data-theme="dark"] .native-legacy-body .text-yellow-600,
+[data-theme="dark"] .native-legacy-body .text-yellow-700,
+[data-theme="dark"] .native-legacy-body .text-yellow-800 {
+  color: #dbeafe !important;
+}
+
+/* Light theme overrides for low-contrast legacy utility classes */
+:root:not([data-theme="dark"]) .native-legacy-body .text-gray-300,
+:root:not([data-theme="dark"]) .native-legacy-body .text-gray-400,
+:root:not([data-theme="dark"]) .native-legacy-body .text-amber-500,
+:root:not([data-theme="dark"]) .native-legacy-body .text-amber-600,
+:root:not([data-theme="dark"]) .native-legacy-body .text-blue-500,
+:root:not([data-theme="dark"]) .native-legacy-body .text-cyan-600,
+:root:not([data-theme="dark"]) .native-legacy-body .text-emerald-500,
+:root:not([data-theme="dark"]) .native-legacy-body .text-emerald-600,
+:root:not([data-theme="dark"]) .native-legacy-body .text-green-300,
+:root:not([data-theme="dark"]) .native-legacy-body .text-green-500,
+:root:not([data-theme="dark"]) .native-legacy-body .text-green-600,
+:root:not([data-theme="dark"]) .native-legacy-body .text-indigo-200,
+:root:not([data-theme="dark"]) .native-legacy-body .text-indigo-400,
+:root:not([data-theme="dark"]) .native-legacy-body .text-indigo-500,
+:root:not([data-theme="dark"]) .native-legacy-body .text-purple-400,
+:root:not([data-theme="dark"]) .native-legacy-body .text-purple-500,
+:root:not([data-theme="dark"]) .native-legacy-body .text-purple-600,
+:root:not([data-theme="dark"]) .native-legacy-body .text-red-300,
+:root:not([data-theme="dark"]) .native-legacy-body .text-red-500,
+:root:not([data-theme="dark"]) .native-legacy-body .text-orange-500,
+:root:not([data-theme="dark"]) .native-legacy-body .text-orange-600,
+:root:not([data-theme="dark"]) .native-legacy-body .text-rose-500,
+:root:not([data-theme="dark"]) .native-legacy-body .text-rose-600,
+:root:not([data-theme="dark"]) .native-legacy-body .text-teal-600,
+:root:not([data-theme="dark"]) .native-legacy-body .text-sky-600,
+:root:not([data-theme="dark"]) .native-legacy-body .text-violet-600,
+:root:not([data-theme="dark"]) .native-legacy-body .text-yellow-300,
+:root:not([data-theme="dark"]) .native-legacy-body .text-yellow-600 {
+  color: #1e293b !important;
+}
+
+/* ==========================================================================
+   Comprehensive Interactive Simulations Theme & Contrast Improvements
+   ========================================================================== */
+
+/* 1. Simulation Playground Containers */
+[data-theme="dark"] .array-container,
+[data-theme="dark"] .structure-container,
+[data-theme="dark"] .graph-container,
+[data-theme="dark"] .rec-tree-container,
+[data-theme="dark"] .callstack-container {
+  background: #0d131f !important;
+  border-color: #1e293b !important;
+  color: #f1f5f9;
+}
+
+/* 2. Interactive Action Buttons & Disabled States */
+[data-theme="dark"] .gradient-btn:disabled,
+[data-theme="dark"] .action-btn:disabled,
+[data-theme="dark"] button:disabled:not(.theme-button) {
+  opacity: 0.55 !important;
+  background: #1e2433 !important;
+  color: #64748b !important;
+  border: 1px solid #334155 !important;
+  box-shadow: none !important;
+  cursor: not-allowed !important;
+}
+
+:root:not([data-theme="dark"]) .gradient-btn:disabled,
+:root:not([data-theme="dark"]) .action-btn:disabled {
+  opacity: 0.65 !important;
+  background: #e2e8f0 !important;
+  color: #94a3b8 !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: none !important;
+  cursor: not-allowed !important;
+}
+
+/* 3. Tab Buttons */
+[data-theme="dark"] .tab-btn.inactive,
+[data-theme="dark"] .tab-btn:not(.active):not(.active-stack):not(.active-queue):not(.active-head):not(.active-tail) {
+  background: #171d2b !important;
+  color: #94a3b8 !important;
+  border-color: #273346 !important;
+}
+
+:root:not([data-theme="dark"]) .tab-btn.inactive {
+  background: #f1f5f9 !important;
+  color: #475569 !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* 4. Inputs, Selects, & Controls */
+[data-theme="dark"] .num-input,
+[data-theme="dark"] .gradient-select,
+[data-theme="dark"] input[type="number"],
+[data-theme="dark"] input[type="text"],
+[data-theme="dark"] select {
+  background: #171d2b !important;
+  color: #f8fafc !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .num-input:focus,
+[data-theme="dark"] .gradient-select:focus,
+[data-theme="dark"] input:focus,
+[data-theme="dark"] select:focus {
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25) !important;
+}
+
+/* 5. Index & Marker Labels */
+[data-theme="dark"] .index-label {
+  background: #171d2b !important;
+  color: #94a3b8 !important;
+  border-color: #334155 !important;
+}
+
+:root:not([data-theme="dark"]) .index-label {
+  background: #f1f5f9 !important;
+  color: #334155 !important;
+  border-color: #94a3b8 !important;
+}
+
+/* 6. Status Messages in Simulation Pages */
+[data-theme="dark"] .status-message.info {
+  background: rgba(99, 102, 241, 0.16) !important;
+  color: #a5b4fc !important;
+  border-right-color: #6366f1 !important;
+}
+
+[data-theme="dark"] .status-message.success {
+  background: rgba(16, 185, 129, 0.16) !important;
+  color: #6ee7b7 !important;
+  border-right-color: #10b981 !important;
+}
+
+[data-theme="dark"] .status-message.error {
+  background: rgba(239, 68, 68, 0.16) !important;
+  color: #fca5a5 !important;
+  border-right-color: #ef4444 !important;
+}
+
+/* 7. Graph Elements */
+[data-theme="dark"] .graph-edge {
+  stroke: #475569 !important;
+}
+
+[data-theme="dark"] .graph-node-unvisited circle {
+  fill: #1e2433 !important;
+  stroke: #475569 !important;
+}
+
+[data-theme="dark"] .info-panel {
+  background: #171d2b !important;
+  border-color: #273346 !important;
+  color: #f1f5f9 !important;
+}
+
+/* 8. Tables & Tracing Logs */
+[data-theme="dark"] .steps-table th,
+[data-theme="dark"] .alphabet-table th {
+  background-color: #1e2433 !important;
+  color: #818cf8 !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .steps-table td,
+[data-theme="dark"] .alphabet-table td {
+  border-color: #273346 !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .steps-table tr:nth-child(even),
+[data-theme="dark"] .alphabet-table tr:nth-child(even) {
+  background-color: #141a27 !important;
+}
+
+[data-theme="dark"] .steps-log-container {
+  background: #0d131f !important;
+  border-color: #1e293b !important;
+}
+
+/* 9. Linked List Nodes & Pointers */
+[data-theme="dark"] .ll-null {
+  background: #171d2b !important;
+  border-color: #334155 !important;
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .concept-card {
+  background: #171d2b !important;
+  border-color: #273346 !important;
+}
+

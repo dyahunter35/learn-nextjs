@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"static/chunks/app/layout-f0c4ad3cf7fd8ce1.js"
+3:"LanguageProvider"
+4:I[7415,["7177","$2"],"$3"]
+5:I[9070,["7177","$2"],"PwaRuntime"]
+6:I[7121,[],""]
+7:I[4581,[],""]
+8:"static/chunks/8500-107859ed31978aa3.js"
+9:"static/chunks/3605-6741f7fa59276122.js"
+a:"static/chunks/app/not-found-92fd73e9c67f887d.js"
+b:I[3605,["8500","$8","3605","$9","4345","$a"],"SiteHeader"]
+c:I[8500,["8500","$8","3605","$9","4345","$a"],""]
+12:I[484,[],"OutletBoundary"]
+13:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[484,[],"$15"]
+18:"MetadataBoundary"
+19:I[484,[],"$18"]
+1b:I[7123,[],"default",1]
+:HL["/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","style"]
+:HL["/learn-nextjs/_next/static/css/3def6aff9dddedae.css","style"]
+:HL["/learn-nextjs/_next/static/css/7f6bd37aab40623f.css","style"]
+e:X
+10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L11",[["$","link","0",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/7f6bd37aab40623f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"string-matching","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Q10"}]]
+d:[["children",{"s":"algorithms","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
+0:{"P":null,"c":["","algorithms","string-matching",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/3def6aff9dddedae.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$Lb",null,{}],["$","main",null,{"className":"catalog-section","children":[["$","h1",null,{"children":"الصفحة غير موجودة"}],["$","p",null,{"children":"قد يكون الرابط قديمًا أو أن الصفحة نُقلت."}],["$","$Lc",null,{"className":"button-primary","href":"/","children":"العودة إلى المقرر"}]]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"GnM396-GCsVae9rp66jTR"}
+e:C
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[6869,[],"IconMark"]
+14:null
+1a:[["$","title","0",{"children":"مطابقة السلاسل | مقرر الحاسوب"}],["$","meta","1",{"name":"description","content":"قارن البحث الساذج بخوارزمية KMP أثناء مطابقة النمط مع النص."}],["$","link","2",{"rel":"manifest","href":"/learn-nextjs/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Computer Science"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/learn-nextjs/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","7",{"rel":"icon","href":"/learn-nextjs/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/learn-nextjs/icons/apple-touch-icon.png"}],["$","$L1c","9",{}]]
+1d:"static/chunks/d3ac728e-26e612b4db28df9f.js"
+1e:"static/chunks/647-632a76df783c3758.js"
+1f:"static/chunks/5872-ecb088fcd6e77e85.js"
+20:"static/chunks/app/algorithms/%5Bslug%5D/page-656e76ee31dca6df.js"
+21:I[3487,["7330","$1d","8500","$8","647","$1e","3605","$9","5872","$1f","1807","$20"],"SiteShell"]
+22:"NativePageEffects"
+23:I[2541,["7330","$1d","8500","$8","647","$1e","3605","$9","5872","$1f","1807","$20"],"$22"]
+24:I[8781,["7330","$1d","8500","$8","647","$1e","3605","$9","5872","$1f","1807","$20"],"default"]
+11:["$","$L21",null,{"algorithm":{"slug":"string-matching","title":"مطابقة السلاسل","english":"String Matching","group":"معرفة إضافية","summary":"قارن البحث الساذج بخوارزمية KMP أثناء مطابقة النمط مع النص.","color":"violet"},"pageKind":"شرح","children":["$","$L23",null,{"scripts":[{"src":"/legacy/assets/js/theme-toggle.js","code":""}],"stylesheets":["/legacy/tailwind.css","/legacy/assets/css/string-matching.css","/legacy/assets/css/design-system.css","/legacy/assets/css/dark-content.css"],"children":["$","$L24",null,{}]}]}]

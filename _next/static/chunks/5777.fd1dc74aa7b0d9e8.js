@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[5777],{5777:(e,n,t)=>{function s(){document.getElementById("mobile-menu").classList.toggle("hidden")}t.r(n),t.d(n,{toggleMenu:()=>s}),Object.assign(window,{toggleMenu:s})}}]);

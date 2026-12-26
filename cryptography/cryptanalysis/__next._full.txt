@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"static/chunks/app/layout-f0c4ad3cf7fd8ce1.js"
+3:"LanguageProvider"
+4:I[7415,["7177","$2"],"$3"]
+5:I[9070,["7177","$2"],"PwaRuntime"]
+6:I[7121,[],""]
+7:I[4581,[],""]
+8:"static/chunks/8500-107859ed31978aa3.js"
+9:"static/chunks/3605-6741f7fa59276122.js"
+a:"static/chunks/app/not-found-92fd73e9c67f887d.js"
+b:I[3605,["8500","$8","3605","$9","4345","$a"],"SiteHeader"]
+c:I[8500,["8500","$8","3605","$9","4345","$a"],""]
+e:"static/chunks/app/cryptography/layout-92cddc8391a9371b.js"
+f:I[6659,["8500","$8","9054","$e"],"CryptoHeader"]
+13:I[1304,[],"ClientPageRoot"]
+14:"static/chunks/6347-dae5a2aee7a6148b.js"
+15:"static/chunks/app/cryptography/cryptanalysis/page-aa8674d38e658d15.js"
+16:I[632,["8500","$8","6347","$14","6620","$15"],"default"]
+19:I[484,[],"OutletBoundary"]
+1a:"$Sreact.suspense"
+1c:"ViewportBoundary"
+1d:I[484,[],"$1c"]
+1f:"MetadataBoundary"
+20:I[484,[],"$1f"]
+22:I[7123,[],"default",1]
+:HL["/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","style"]
+:HL["/learn-nextjs/_next/static/css/3def6aff9dddedae.css","style"]
+:HL["/learn-nextjs/_next/static/css/1e725db8a6dbbdeb.css","style"]
+11:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L13",null,{"Component":"$16","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@17","$@18"]}}],null,["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}],"p":false,"v":null}}]]
+10:[["children",{"s":"cryptanalysis","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$11"},"c":"$Q12"}]]
+d:[["children",{"s":"cryptography","h":512,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/1e725db8a6dbbdeb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","div",null,{"className":"crypto-universe min-h-screen bg-[#0b0f19] text-slate-100 selection:bg-sky-500 selection:text-white","children":[["$","$Lf",null,{}],["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"mt-20 border-t border-[#1f2d48] bg-[#080c14] py-8 text-center text-xs text-slate-500","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4","children":[["$","p",null,{"children":"منصة التشفير والتحليل التاريخي · صُممت كنموذج تفاعلي متقدم يجمع بين النظرية الرياضية والتطبيق العملي."}],["$","p",null,{"className":"font-mono text-slate-600","children":"SECURE CIPHERS · CRYPTANALYSIS · HISTORICAL BATTLES · STEGANOGRAPHY"}]]}]}]]}]]}],"p":false,"v":null},"c":"$Q10"}]]
+0:{"P":null,"c":["","cryptography","cryptanalysis",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/3def6aff9dddedae.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$Lb",null,{}],["$","main",null,{"className":"catalog-section","children":[["$","h1",null,{"children":"الصفحة غير موجودة"}],["$","p",null,{"children":"قد يكون الرابط قديمًا أو أن الصفحة نُقلت."}],["$","$Lc",null,{"className":"button-primary","href":"/","children":"العودة إلى المقرر"}]]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":"$L21"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$22",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"GnM396-GCsVae9rp66jTR"}
+11:C
+17:{}
+18:"$12:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+1e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+23:I[6869,[],"IconMark"]
+1b:null
+21:[["$","title","0",{"children":"منصة التشفير التفاعلية ومسرح التاريخ | Interactive Cryptography Dashboard | مقرر الحاسوب"}],["$","meta","1",{"name":"description","content":"معامل تفاعلية لكافة خوارزميات التشفير الكلاسيكي، التحليل والكسر، آلة إنيجما الميكانيكية، المحاكاة التاريخية، ومختبر الإخفاء."}],["$","link","2",{"rel":"manifest","href":"/learn-nextjs/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Computer Science"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/learn-nextjs/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","7",{"rel":"icon","href":"/learn-nextjs/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/learn-nextjs/icons/apple-touch-icon.png"}],["$","$L23","9",{}]]
