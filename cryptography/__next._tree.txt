@@ -3,4 +3,4 @@
 :HL["/learn-nextjs/_next/static/css/1e725db8a6dbbdeb.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"cryptography","h":96,"c":"$Q2"}]]
-0:{"b":"cPb2pSHRZV-LYLevAul8K","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"nhZsyxeU8mCzcUTK4zJYG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
