@@ -1,4 +1,4 @@
 :HL["/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","style"]
 :HL["/learn-nextjs/_next/static/css/636e1bce593e882a.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"tli_nPbFEvQ1p5xrLBuAQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"rJYz6szMT-ckLFMZhxK-J","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
