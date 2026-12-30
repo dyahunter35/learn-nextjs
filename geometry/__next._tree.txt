@@ -2,4 +2,4 @@
 :HL["/learn-nextjs/_next/static/css/dc44b2376eedd799.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"geometry","h":96,"c":"$Q2"}]]
-0:{"b":"22vwevg9GPTnYGjD_aguD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"iaENpJcBP97ANwE9K6KgT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
