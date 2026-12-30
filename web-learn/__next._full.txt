@@ -6,27 +6,28 @@
 6:I[7121,[],""]
 7:I[4581,[],""]
 8:"static/chunks/8500-107859ed31978aa3.js"
-9:"static/chunks/3605-b7959d6f82fc71c2.js"
-a:"static/chunks/app/web-learn/page-724e5409eb57b7bb.js"
-b:I[3605,["8500","$8","3605","$9","3808","$a"],"SiteHeader"]
-c:"static/chunks/app/not-found-ef6953c6fb404a4f.js"
-d:I[8500,["8500","$8","3605","$9","4345","$c"],""]
-11:I[8954,["8500","$8","3605","$9","3808","$a"],"WebLearnIndex"]
-12:I[484,[],"OutletBoundary"]
-13:"$Sreact.suspense"
-15:"ViewportBoundary"
-16:I[484,[],"$15"]
-18:"MetadataBoundary"
-19:I[484,[],"$18"]
-1b:I[7123,[],"default",1]
+9:"static/chunks/3605-e97fec0fad83b0b0.js"
+a:"static/chunks/8921-f5eaefc8efc7f6d5.js"
+b:"static/chunks/app/web-learn/page-c0510fa3c9f2a830.js"
+c:I[3605,["8500","$8","3605","$9","8921","$a","3808","$b"],"SiteHeader"]
+d:"static/chunks/app/not-found-ef6953c6fb404a4f.js"
+e:I[8500,["8500","$8","3605","$9","4345","$d"],""]
+12:I[8424,["8500","$8","3605","$9","8921","$a","3808","$b"],"WebLearnIndex"]
+13:I[484,[],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[484,[],"$16"]
+19:"MetadataBoundary"
+1a:I[484,[],"$19"]
+1c:I[7123,[],"default",1]
 :HL["/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","style"]
-:HL["/learn-nextjs/_next/static/css/ee7f17cec2231ca4.css","style"]
-f:X
-10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$Lb",null,{}],["$","main",null,{"children":["$","$L11",null,{}]}]],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
-e:[["children",{"s":"web-learn","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","web-learn",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/ee7f17cec2231ca4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$Lb",null,{}],["$","main",null,{"className":"catalog-section","children":[["$","h1",null,{"children":"الصفحة غير موجودة"}],["$","p",null,{"children":"قد يكون الرابط قديمًا أو أن الصفحة نُقلت."}],["$","$Ld",null,{"className":"button-primary","href":"/","children":"العودة إلى المقرر"}]]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"OzKpa-1A3VKCWOrRE-w_p"}
-f:C
-17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-1c:I[6869,[],"IconMark"]
-14:null
-1a:[["$","title","0",{"children":"تعلّم الويب | مقرر الحاسوب"}],["$","meta","1",{"name":"description","content":"تعلّم بناء صفحات الويب خطوة بخطوة بأمثلة حية من هاتفك."}],["$","link","2",{"rel":"manifest","href":"/learn-nextjs/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Computer Science"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/learn-nextjs/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","7",{"rel":"icon","href":"/learn-nextjs/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/learn-nextjs/icons/apple-touch-icon.png"}],["$","$L1c","9",{}]]
+:HL["/learn-nextjs/_next/static/css/6a9bed1f58a87477.css","style"]
+10:X
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$Lc",null,{}],["$","main",null,{"children":["$","$L12",null,{}]}]],null,["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":"web-learn","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
+0:{"P":null,"c":["","web-learn",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/6a9bed1f58a87477.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$Lc",null,{}],["$","main",null,{"className":"catalog-section","children":[["$","h1",null,{"children":"الصفحة غير موجودة"}],["$","p",null,{"children":"قد يكون الرابط قديمًا أو أن الصفحة نُقلت."}],["$","$Le",null,{"className":"button-primary","href":"/","children":"العودة إلى المقرر"}]]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"JQJYwOqqV1ArSJGMnZ2YT"}
+10:C
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1d:I[6869,[],"IconMark"]
+15:null
+1b:[["$","title","0",{"children":"تعلّم الويب | مقرر الحاسوب"}],["$","meta","1",{"name":"description","content":"تعلّم بناء صفحات الويب خطوة بخطوة بأمثلة حية من هاتفك."}],["$","link","2",{"rel":"manifest","href":"/learn-nextjs/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Computer Science"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/learn-nextjs/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","7",{"rel":"icon","href":"/learn-nextjs/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/learn-nextjs/icons/apple-touch-icon.png"}],["$","$L1d","9",{}]]

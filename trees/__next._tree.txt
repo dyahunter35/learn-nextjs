@@ -1,5 +1,5 @@
 :HL["/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","style"]
-:HL["/learn-nextjs/_next/static/css/ee7f17cec2231ca4.css","style"]
+:HL["/learn-nextjs/_next/static/css/6a9bed1f58a87477.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"trees","h":96,"c":"$Q2"}]]
-0:{"b":"OzKpa-1A3VKCWOrRE-w_p","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JQJYwOqqV1ArSJGMnZ2YT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

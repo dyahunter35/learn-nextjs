@@ -6,28 +6,29 @@
 6:I[7121,[],""]
 7:I[4581,[],""]
 8:"static/chunks/8500-107859ed31978aa3.js"
-9:"static/chunks/3605-b7959d6f82fc71c2.js"
+9:"static/chunks/3605-e97fec0fad83b0b0.js"
 a:"static/chunks/app/not-found-ef6953c6fb404a4f.js"
 b:I[3605,["8500","$8","3605","$9","4345","$a"],"SiteHeader"]
 c:I[8500,["8500","$8","3605","$9","4345","$a"],""]
 e:I[1304,[],"ClientPageRoot"]
 f:"static/chunks/5772-f4011362da0561a5.js"
-10:"static/chunks/app/page-ff84341e8ca8a051.js"
-11:I[5281,["8500","$8","5772","$f","3605","$9","8974","$10"],"default"]
-14:I[484,[],"OutletBoundary"]
-15:"$Sreact.suspense"
-17:"ViewportBoundary"
-18:I[484,[],"$17"]
-1a:"MetadataBoundary"
-1b:I[484,[],"$1a"]
-1d:I[7123,[],"default",1]
+10:"static/chunks/8921-f5eaefc8efc7f6d5.js"
+11:"static/chunks/app/page-9f45f83ac5a9e60f.js"
+12:I[5281,["8500","$8","5772","$f","3605","$9","8921","$10","8974","$11"],"default"]
+15:I[484,[],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[484,[],"$18"]
+1b:"MetadataBoundary"
+1c:I[484,[],"$1b"]
+1e:I[7123,[],"default",1]
 :HL["/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","style"]
-:HL["/learn-nextjs/_next/static/css/ee7f17cec2231ca4.css","style"]
-d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Le",null,{"Component":"$11","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@12","$@13"]}}],null,["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/ee7f17cec2231ca4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$Lb",null,{}],["$","main",null,{"className":"catalog-section","children":[["$","h1",null,{"children":"الصفحة غير موجودة"}],["$","p",null,{"children":"قد يكون الرابط قديمًا أو أن الصفحة نُقلت."}],["$","$Lc",null,{"className":"button-primary","href":"/","children":"العودة إلى المقرر"}]]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"OzKpa-1A3VKCWOrRE-w_p"}
-12:{}
-13:"$d:0:1:d:r:props:children:0:props:serverProvidedParams:params"
-19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-1e:I[6869,[],"IconMark"]
-16:null
-1c:[["$","title","0",{"children":"مقرر الحاسوب | الخوارزميات والمحاكاة"}],["$","meta","1",{"name":"description","content":"تعلّم الخوارزميات وهياكل البيانات من خلال الشرح والكود والمحاكاة التفاعلية."}],["$","link","2",{"rel":"manifest","href":"/learn-nextjs/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Computer Science"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/learn-nextjs/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","7",{"rel":"icon","href":"/learn-nextjs/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/learn-nextjs/icons/apple-touch-icon.png"}],["$","$L1e","9",{}]]
+:HL["/learn-nextjs/_next/static/css/6a9bed1f58a87477.css","style"]
+d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Le",null,{"Component":"$12","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@13","$@14"]}}],null,["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/learn-nextjs/_next/static/css/6a9bed1f58a87477.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$Lb",null,{}],["$","main",null,{"className":"catalog-section","children":[["$","h1",null,{"children":"الصفحة غير موجودة"}],["$","p",null,{"children":"قد يكون الرابط قديمًا أو أن الصفحة نُقلت."}],["$","$Lc",null,{"className":"button-primary","href":"/","children":"العودة إلى المقرر"}]]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"JQJYwOqqV1ArSJGMnZ2YT"}
+13:{}
+14:"$d:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1f:I[6869,[],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"مقرر الحاسوب | الخوارزميات والمحاكاة"}],["$","meta","1",{"name":"description","content":"تعلّم الخوارزميات وهياكل البيانات من خلال الشرح والكود والمحاكاة التفاعلية."}],["$","link","2",{"rel":"manifest","href":"/learn-nextjs/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Computer Science"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/learn-nextjs/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","7",{"rel":"icon","href":"/learn-nextjs/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/learn-nextjs/icons/apple-touch-icon.png"}],["$","$L1f","9",{}]]
