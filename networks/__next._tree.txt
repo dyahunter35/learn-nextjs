@@ -1,7 +1,7 @@
 :HL["/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","style"]
-:HL["/learn-nextjs/_next/static/css/636e1bce593e882a.css","style"]
+:HL["/learn-nextjs/_next/static/css/dc44b2376eedd799.css","style"]
 :HL["/learn-nextjs/_next/static/css/50193cf9acf85a34.css","style"]
 :HL["/learn-nextjs/_next/static/css/3e43c6369808dd09.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"networks","h":96,"c":"$Q2"}]]
-0:{"b":"rJYz6szMT-ckLFMZhxK-J","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"22vwevg9GPTnYGjD_aguD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
