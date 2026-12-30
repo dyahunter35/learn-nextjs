@@ -2,4 +2,4 @@
 :HL["/learn-nextjs/_next/static/css/beb787c6f729690a.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"Kmltxf3OFuBbRTKZx73dl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"cPb2pSHRZV-LYLevAul8K","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
