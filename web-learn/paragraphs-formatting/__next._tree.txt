@@ -1,6 +1,6 @@
 :HL["/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","style"]
-:HL["/learn-nextjs/_next/static/css/dc44b2376eedd799.css","style"]
+:HL["/learn-nextjs/_next/static/css/beb787c6f729690a.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"paragraphs-formatting","s":["html-basics","playground"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"web-learn","h":96,"c":"$Q2"}]]
-0:{"b":"iaENpJcBP97ANwE9K6KgT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Kmltxf3OFuBbRTKZx73dl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
