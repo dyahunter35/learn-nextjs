@@ -1,0 +1,76 @@
+Proprietary License — All Rights Reserved
+==========================================
+
+Copyright © 2026 Diaa Al-Bushra Mohammed (ضياء البشري محمد).
+All rights reserved.
+
+This license covers the source code, design, educational content, lessons,
+examples, exercises, text, images, and all other materials of this
+educational website and its source repository (collectively, the "Work").
+
+PERMITTED USE
+-------------
+You may view the Work and use the published website for personal learning
+and study. Viewing the source code for the purpose of learning how it works
+is permitted.
+
+PROHIBITED USE
+--------------
+Without prior written permission from the copyright owner, you may NOT:
+
+1. Copy, reproduce, or redistribute the Work, in whole or in part.
+2. Modify, adapt, translate, or create derivative works based on the Work.
+3. Host, publish, deploy, or make the Work (or any modified version of it)
+   available to others, whether free of charge or for payment.
+4. Use the Work, its content, or its design in any other website,
+   application, course, or product, commercial or non-commercial.
+5. Remove or alter any copyright notice, author credit, or this license.
+
+Third-party libraries and assets included in or used by the Work remain
+subject to their own respective licenses.
+
+No permission is granted by implication. For any use beyond viewing and
+personal learning, contact the copyright owner and obtain written
+permission first.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT OWNER BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE WORK.
+
+
+رخصة ملكية خاصة — جميع الحقوق محفوظة
+====================================
+
+حقوق النشر © 2026 ضياء البشري محمد (Diaa Al-Bushra Mohammed).
+جميع الحقوق محفوظة.
+
+تشمل هذه الرخصة الكود المصدري والتصميم والمحتوى التعليمي والدروس والأمثلة
+والتمارين والنصوص والصور وجميع مواد هذا الموقع التعليمي ومستودعه المصدري
+(ويُشار إليها مجتمعة بـ«العمل»).
+
+الاستخدام المسموح
+-----------------
+يجوز لك مشاهدة العمل واستخدام الموقع المنشور للتعلم والدراسة الشخصية،
+كما يجوز الاطلاع على الكود المصدري بغرض التعلم وفهم طريقة عمله.
+
+الاستخدام المحظور
+-----------------
+دون إذن كتابي مسبق من صاحب حقوق النشر، لا يجوز لك:
+
+1. نسخ العمل أو إعادة إنتاجه أو إعادة توزيعه، كليًا أو جزئيًا.
+2. تعديل العمل أو تكييفه أو ترجمته أو إنشاء أعمال مشتقة منه.
+3. استضافة العمل أو نشره أو إتاحته للآخرين، أو أي نسخة معدّلة منه،
+   سواء كان ذلك مجانًا أو بمقابل.
+4. استخدام العمل أو محتواه أو تصميمه في أي موقع أو تطبيق أو مقرر أو
+   منتج آخر، تجاريًا كان أو غير تجاري.
+5. إزالة أو تغيير أي إشعار بحقوق النشر أو اسم المؤلف أو هذه الرخصة.
+
+تظل المكتبات والمواد التابعة لأطراف ثالثة والمستخدمة في العمل خاضعة
+لرخصها الخاصة.
+
+لا يُمنح أي إذن ضمنًا. لأي استخدام يتجاوز المشاهدة والتعلم الشخصي،
+تواصل مع صاحب حقوق النشر واحصل على إذن كتابي أولًا.
+
+يُقدَّم العمل «كما هو» دون أي ضمان من أي نوع، صريحًا كان أو ضمنيًا،
+ولا يتحمل صاحب حقوق النشر أي مسؤولية عن أي مطالبة أو ضرر ينشأ عن
+استخدام العمل.
