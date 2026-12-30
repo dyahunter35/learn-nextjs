@@ -1,8 +1,8 @@
 :HL["/learn-nextjs/_next/static/css/af8f6d783fc5d727.css","style"]
-:HL["/learn-nextjs/_next/static/css/3def6aff9dddedae.css","style"]
+:HL["/learn-nextjs/_next/static/css/636e1bce593e882a.css","style"]
 :HL["/learn-nextjs/_next/static/css/7f6bd37aab40623f.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"simulation","h":96,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"converters","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"algorithms","h":131168,"c":"$Q2"}]]
-0:{"b":"-0oBC3TlF2W2gWSRd_n6V","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"714okQM11P8cZ6i4VRIOu","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
